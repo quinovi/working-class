@@ -17,6 +17,7 @@ The Creator Console is the creator-facing operational home in the MVP. Its purpo
 ## Core capabilities in MVP
 - list creator events
 - show event status
+- show and export event ticket buyers
 - create draft events
 - edit draft events
 - submit events for approval
