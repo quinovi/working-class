@@ -1,0 +1,36 @@
+site_name: Working Class MVP
+site_description: Working Class MVP scope and design principles
+theme:
+  name: null
+  custom_dir: plumbus-theme
+
+nav:
+  - Home: index.md
+  - Executive Summary: executive-summary.md
+  - MVP Scope: mvp-scope.md
+  - Design Pillars: design-pillars.md
+  - Core Domain Model: core-domain-model.md
+  - User Roles:
+      - Overview: user-roles/index.md
+      - Customers: user-roles/customers.md
+      - Creators: user-roles/creators.md
+      - Operators: user-roles/operators.md
+  - Core Flows:
+      - Overview: core-flows/index.md
+      - Customer Journey: core-flows/customer-journey.md
+      - Creator Workflow: core-flows/creator-workflow.md
+      - Operator Workflow: core-flows/operator-workflow.md
+  - Screens:
+      - Overview: screens/index.md
+      - Event List / Discovery: screens/event-list-discovery.md
+      - Event Page: screens/event-page.md
+      - Checkout: screens/checkout.md
+      - Booking Confirmation: screens/booking-confirmation.md
+      - My Bookings: screens/my-bookings.md
+      - Creator Console: screens/creator-console.md
+      - Event Editor: screens/event-editor.md
+      - Operator Console: screens/operator-console.md
+      - Reporting: screens/reporting.md
+  - Business Rules: business-rules.md
+  - Out of Scope: out-of-scope.md
+  - Open Questions for Feedback: open-questions-for-feedback.md
